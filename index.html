@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zamir Gold — Fine Gold Jewellery & Bullion, Dubai</title>
+<meta name="description" content="Zamir Gold, Dubai. Fine gold jewellery, bars and coins — priced by the gram at the day's rate.">
+<meta name="theme-color" content="#0a0806">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0806'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23d9b65a'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Rate ticker -->
+<div class="ticker" aria-label="Today's shop gold rates">
+  <div class="ticker-track" id="ticker"></div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Zamir Gold home">
+    <span class="brand-mark">Z</span>
+    <span class="brand-name">Zamir <em>Gold</em></span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#collection">Collection</a>
+    <a href="#rates">Gold rate</a>
+    <a href="#house">The house</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <button class="bag-btn" id="openBag" aria-label="Open bag">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    <span>Bag</span><b id="bagCount">0</b>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="dust" aria-hidden="true"></canvas>
+    <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Dubai · Fine gold jewellery & bullion</p>
+      <h1>Gold that holds<br>its <em>light.</em></h1>
+      <p class="lede">Jewellery, bars and coins from Zamir Gold — weighed in front of you, priced by the gram at the day's rate, and now delivered from our Dubai counter to your door.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#collection">Explore the collection</a>
+        <a class="btn btn-ghost" href="#rates">Today's gold rate</a>
+      </div>
+    </div>
+    <ul class="hero-facts">
+      <li><b>24K · 22K · 21K · 18K</b><span>Hallmarked purity</span></li>
+      <li><b>Priced by the gram</b><span>Transparent making charge</span></li>
+      <li><b>Insured delivery</b><span>Or collect in store</span></li>
+    </ul>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="section" id="collection">
+    <header class="section-head reveal">
+      <p class="eyebrow">The collection</p>
+      <h2>Chosen pieces, <em>honest weights.</em></h2>
+      <p class="section-sub">Every price below is calculated live: weight × today's rate for its karat, plus a fixed making charge.</p>
+    </header>
+    <div class="filters reveal" id="filters" role="tablist" aria-label="Categories"></div>
+    <div class="toolbar reveal">
+      <span id="count" class="meta"></span>
+      <select id="fKarat" aria-label="Filter by purity"></select>
+      <select id="fSort" aria-label="Sort">
+        <option value="featured">Featured</option><option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option><option value="light">Weight: lightest first</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- RATES -->
+  <section class="section rates" id="rates">
+    <header class="section-head reveal">
+      <p class="eyebrow">Today's shop rate</p>
+      <h2>One rate. <em>No surprises.</em></h2>
+      <p class="section-sub">Per gram, in AED, before making charge and 5% VAT.</p>
+    </header>
+    <div class="rate-cards reveal" id="rateCards"></div>
+    <div class="calc reveal">
+      <div>
+        <h3>Gold value calculator</h3>
+        <p>See what a weight of gold is worth at today's shop rate.</p>
+      </div>
+      <label>Weight (g)<input id="calcW" type="number" min="0" step="0.1" value="10" inputmode="decimal"></label>
+      <label>Purity<select id="calcK"></select></label>
+      <output id="calcOut" aria-live="polite"></output>
+    </div>
+  </section>
+
+  <!-- HOUSE -->
+  <section class="section house" id="house">
+    <div class="house-art reveal" aria-hidden="true"><div class="ingot"><span>ZAMIR<br>GOLD</span><small>999.9</small></div></div>
+    <div class="house-copy reveal">
+      <p class="eyebrow">The house</p>
+      <h2>A Dubai counter, <em>now open everywhere.</em></h2>
+      <p>Zamir Gold is a working gold shop in Dubai. The way we sell online is the way we sell across the counter: the piece is weighed, the karat is stamped, the rate is the day's rate, and the making charge is stated plainly.</p>
+      <ul class="pillars">
+        <li><b>Weighed, not guessed</b>Every listing shows its exact gram weight.</li>
+        <li><b>Stamped purity</b>Karat is marked on each piece and on your invoice.</li>
+        <li><b>A person to talk to</b>Message the shop before you buy — we answer.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section visit" id="visit">
+    <header class="section-head reveal">
+      <p class="eyebrow">Visit</p>
+      <h2>Come and see it <em>in the hand.</em></h2>
+    </header>
+    <div class="visit-grid reveal">
+      <div><h4>Find us</h4><p id="vAddress"></p></div>
+      <div><h4>Hours</h4><p id="vHours"></p></div>
+      <div><h4>Speak to us</h4><p id="vContact"></p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span class="brand-name">Zamir <em>Gold</em></span>
+  <p>© <span id="year"></span> Zamir Gold, Dubai. Prices follow the shop's daily gold rate and may change without notice.</p>
+</footer>
+
+<!-- Bag drawer -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Your bag" aria-hidden="true">
+  <header><h3>Your bag</h3><button class="x" data-close aria-label="Close">×</button></header>
+  <div class="drawer-body" id="bagItems"></div>
+  <footer id="bagFoot"></footer>
+</aside>
+
+<!-- Modal (product view + checkout) -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" hidden>
+  <div class="modal-card" id="modalCard"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
