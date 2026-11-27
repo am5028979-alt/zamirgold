@@ -10,7 +10,7 @@ const SHOP = {
   whatsapp: "",                  // e.g. "9715XXXXXXXX" (no + or spaces) — enables WhatsApp orders
   phone: "+971 56 837 4574",
   email: "hello@zamirgold.com",
-  address: "Your shop address, Dubai, UAE",
+  address: "27th Floor, Al Saqr Tower, Sheikh Zayed Road, Dubai, UAE",
   hours: [["Saturday – Thursday", "10:00 – 22:00"], ["Friday", "16:00 – 22:00"]],
 };
 
